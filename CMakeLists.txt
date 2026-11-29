@@ -19,10 +19,19 @@ FetchContent_Declare(
     GIT_TAG 7b2893e35891c0c85bee5595caafaf3c2044b409
 )
 
-FetchContent_MakeAvailable(lodepng)
+FetchContent_Declare(
+    stb
+    GIT_REPOSITORY https://github.com/nothings/stb.git
+    GIT_TAG 6b5799bae8a1fe3792691ef4b72ae26434c3e799
+)
+
+FetchContent_MakeAvailable(lodepng stb)
 
 add_library(lodepng STATIC ${lodepng_SOURCE_DIR}/lodepng.cpp)
 target_include_directories(lodepng PUBLIC ${lodepng_SOURCE_DIR})
+
+add_library(stb_headers INTERFACE)
+target_include_directories(stb_headers SYSTEM INTERFACE ${stb_SOURCE_DIR})
 
 add_library(project_warnings INTERFACE)
 
@@ -41,6 +50,7 @@ add_library(raytracer_core
     src/image/image.cpp
     src/material/material.cpp
     src/math/vector.cpp
+    src/output/jpeg_saver.cpp
     src/output/png_saver.cpp
     src/render/camera.cpp
     src/render/trace.cpp
@@ -53,7 +63,7 @@ target_include_directories(raytracer_core
         $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/src>
 )
 
-target_link_libraries(raytracer_core PRIVATE lodepng project_warnings)
+target_link_libraries(raytracer_core PRIVATE lodepng project_warnings stb_headers)
 
 add_executable(raytracer
     src/main.cpp

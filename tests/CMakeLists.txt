@@ -18,6 +18,7 @@ add_executable(raytracer_tests
     image/test_image.cpp
     material/test_material.cpp
     math/test_vector.cpp
+    output/test_jpeg_saver.cpp
     output/test_png_saver.cpp
     render/test_camera.cpp
     render/test_trace.cpp
@@ -33,6 +34,7 @@ target_link_libraries(raytracer_tests
         lodepng
         project_warnings
         raytracer_core
+        stb_headers
 )
 
 list(APPEND CMAKE_MODULE_PATH ${catch2_SOURCE_DIR}/extras)
