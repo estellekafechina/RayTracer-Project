@@ -3,6 +3,7 @@
 /CMakeUserPresets.json
 /compile_commands.json
 /image.png
+/image.jpg
 .DS_Store
 *.user
 *.suo

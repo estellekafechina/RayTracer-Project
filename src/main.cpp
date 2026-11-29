@@ -2,7 +2,7 @@
 #include "geometry/sphere.h"
 #include "geometry/triangle.h"
 #include "image/image.h"
-#include "output/png_saver.h"
+#include "output/jpeg_saver.h"
 #include "render/camera.h"
 #include "scene/scene.h"
 
@@ -35,8 +35,8 @@ int main() {
     ));
     const Image image = camera.render(scene, 400, 300);
 
-    const std::string path = "image.png";
-    const PngSaver saver;
+    const std::string path = "image.jpg";
+    const JpegSaver saver;
     saver.save(image, path);
 
     std::cout << path << '\n';
