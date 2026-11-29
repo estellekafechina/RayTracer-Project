@@ -1,5 +1,6 @@
 #include "geometry/plane.h"
 #include "geometry/sphere.h"
+#include "geometry/triangle.h"
 #include "image/image.h"
 #include "output/png_saver.h"
 #include "render/camera.h"
@@ -25,6 +26,12 @@ int main() {
         Vector(0.0, -5.0, 0.0),
         Vector(0.0, 1.0, 0.0),
         Material(Colour(0.8, 0.8, 0.8))
+    ));
+    scene.add(std::make_unique<Triangle>(
+        Vector(-5.5, -1.5, 5.0),
+        Vector(-4.5, 2.4, 5.0),
+        Vector(-3.65, -1.5, 5.0),
+        Material(Colour(0.1, 0.7, 1.0))
     ));
     const Image image = camera.render(scene, 400, 300);
 
