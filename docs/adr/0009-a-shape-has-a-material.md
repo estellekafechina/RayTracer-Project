@@ -14,7 +14,7 @@ Each concrete shape contains a `Material` and includes that material in its
 
 ## Status
 
-Proposed
+Accepted
 
 ## Consequences
 

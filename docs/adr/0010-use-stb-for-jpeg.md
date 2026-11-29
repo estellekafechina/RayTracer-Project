@@ -19,7 +19,7 @@ headers through CMake from the same pinned stb commit. Keep LodePNG for PNG.
 
 ## Status
 
-Proposed
+Accepted
 
 ## Consequences
 

@@ -12,7 +12,7 @@ Use a separate `Colour` class with red, green and blue components.
 
 ## Status
 
-Proposed
+Accepted
 
 ## Consequences
 

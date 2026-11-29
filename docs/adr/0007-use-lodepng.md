@@ -27,7 +27,7 @@ library or format means writing a new saver class.
 
 ## Status
 
-Proposed
+Accepted
 
 ## Consequences
 

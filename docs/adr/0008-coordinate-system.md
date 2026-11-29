@@ -14,7 +14,7 @@ left to right and rows from top to bottom, starting at the top-left pixel.
 
 ## Status
 
-Proposed
+Accepted
 
 ## Consequences
 
